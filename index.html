@@ -1,0 +1,1088 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="SVS Rehab Clinic — Specialized swallowing, voice and speech rehabilitation in Mississauga & Toronto, GTA. Expert SLP therapy, myofunctional therapy, VitalStim, and more.">
+<title>SVS Rehab Clinic | Swallowing, Voice & Speech Specialists — Mississauga & Toronto</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --teal:    #1a6b6b;
+    --teal-lt: #2a9090;
+    --teal-dk: #104646;
+    --sage:    #d6e8e2;
+    --cream:   #f8f5f0;
+    --warm:    #e8dfd4;
+    --ink:     #1c2626;
+    --mid:     #4a5c5c;
+    --gold:    #c09a5b;
+    --white:   #ffffff;
+    --radius:  4px;
+    --trans:   0.3s ease;
+  }
+
+  html { scroll-behavior: smooth; }
+
+  body {
+    font-family: 'DM Sans', sans-serif;
+    font-weight: 300;
+    color: var(--ink);
+    background: var(--white);
+    line-height: 1.65;
+    overflow-x: hidden;
+  }
+
+  h1,h2,h3,h4 {
+    font-family: 'Cormorant Garamond', Georgia, serif;
+    font-weight: 600;
+    line-height: 1.15;
+  }
+
+  a { color: inherit; text-decoration: none; }
+  img { display: block; max-width: 100%; height: auto; }
+
+  /* ── NAV ── */
+  nav {
+    position: fixed; top: 0; left: 0; right: 0; z-index: 100;
+    background: rgba(255,255,255,0.96);
+    backdrop-filter: blur(8px);
+    border-bottom: 1px solid rgba(26,107,107,0.12);
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 0 5vw;
+    height: 70px;
+    transition: box-shadow var(--trans);
+  }
+  nav.scrolled { box-shadow: 0 2px 24px rgba(26,107,107,0.1); }
+
+  .nav-logo {
+    display: flex; align-items: center; gap: 12px;
+  }
+  .nav-logo-mark {
+    width: 40px; height: 40px;
+    background: var(--teal);
+    border-radius: 50%;
+    display: flex; align-items: center; justify-content: center;
+    flex-shrink: 0;
+  }
+  .nav-logo-mark svg { width: 22px; height: 22px; fill: white; }
+  .nav-logo-text { display: flex; flex-direction: column; line-height: 1.1; }
+  .nav-logo-text strong { font-family: 'Cormorant Garamond', serif; font-weight: 600; font-size: 1.15rem; color: var(--teal-dk); }
+  .nav-logo-text span { font-size: 0.68rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--mid); font-weight: 400; }
+
+  .nav-links { display: flex; gap: 2rem; align-items: center; }
+  .nav-links a { font-size: 0.85rem; font-weight: 400; color: var(--mid); letter-spacing: 0.02em; transition: color var(--trans); }
+  .nav-links a:hover { color: var(--teal); }
+  .nav-cta {
+    background: var(--teal); color: white !important;
+    padding: 10px 22px; border-radius: var(--radius);
+    font-size: 0.82rem !important; font-weight: 500 !important;
+    letter-spacing: 0.04em;
+    transition: background var(--trans), transform var(--trans);
+  }
+  .nav-cta:hover { background: var(--teal-dk) !important; transform: translateY(-1px); }
+
+  .hamburger { display: none; cursor: pointer; background: none; border: none; padding: 4px; }
+  .hamburger span { display: block; width: 24px; height: 2px; background: var(--ink); margin: 5px 0; transition: var(--trans); }
+
+  .mobile-menu {
+    display: none; position: fixed; top: 70px; left: 0; right: 0; bottom: 0;
+    background: white; z-index: 99; flex-direction: column; gap: 0;
+    padding: 1.5rem 5vw 2rem;
+    overflow-y: auto;
+  }
+  .mobile-menu.open { display: flex; }
+  .mobile-menu a { padding: 1rem 0; border-bottom: 1px solid var(--sage); font-size: 1.1rem; color: var(--ink); }
+  .mobile-menu .mob-cta {
+    margin-top: 1.5rem; background: var(--teal); color: white;
+    padding: 14px 24px; border-radius: var(--radius); text-align: center;
+    font-weight: 500; letter-spacing: 0.04em;
+  }
+
+  /* ── HERO ── */
+  .hero {
+    min-height: 100vh;
+    display: grid; grid-template-columns: 1fr 1fr;
+    padding-top: 70px;
+    overflow: hidden;
+  }
+  .hero-content {
+    display: flex; flex-direction: column; justify-content: center;
+    padding: 6rem 5vw 5rem 8vw;
+    background: var(--cream);
+    position: relative;
+  }
+  .hero-content::after {
+    content: '';
+    position: absolute; right: -1px; top: 0; bottom: 0; width: 60px;
+    background: var(--cream);
+    clip-path: polygon(0 0, 0% 100%, 100% 50%);
+    z-index: 2;
+  }
+  .hero-badge {
+    display: inline-flex; align-items: center; gap: 8px;
+    background: var(--sage); color: var(--teal-dk);
+    padding: 6px 14px; border-radius: 20px;
+    font-size: 0.75rem; font-weight: 500; letter-spacing: 0.05em; text-transform: uppercase;
+    margin-bottom: 1.8rem; width: fit-content;
+  }
+  .hero-badge::before {
+    content: ''; width: 6px; height: 6px; border-radius: 50%; background: var(--teal);
+  }
+  .hero h1 {
+    font-size: clamp(2.6rem, 4.5vw, 4rem);
+    color: var(--teal-dk);
+    margin-bottom: 1.4rem;
+  }
+  .hero h1 em { color: var(--teal-lt); font-style: normal; }
+  .hero-desc {
+    font-size: 1.05rem; color: var(--mid); max-width: 460px;
+    margin-bottom: 2.4rem; line-height: 1.75;
+  }
+  .hero-actions { display: flex; gap: 1rem; flex-wrap: wrap; margin-bottom: 2.8rem; }
+  .btn-primary {
+    background: var(--teal); color: white;
+    padding: 15px 32px; border-radius: var(--radius);
+    font-size: 0.92rem; font-weight: 500; letter-spacing: 0.03em;
+    transition: background var(--trans), transform var(--trans), box-shadow var(--trans);
+    display: inline-flex; align-items: center; gap: 8px;
+  }
+  .btn-primary:hover { background: var(--teal-dk); transform: translateY(-2px); box-shadow: 0 8px 24px rgba(26,107,107,0.25); }
+  .btn-ghost {
+    border: 1.5px solid var(--teal); color: var(--teal);
+    padding: 14px 28px; border-radius: var(--radius);
+    font-size: 0.92rem; font-weight: 400;
+    transition: background var(--trans), color var(--trans);
+  }
+  .btn-ghost:hover { background: var(--teal); color: white; }
+
+  .hero-trust {
+    display: flex; gap: 2rem; align-items: center; flex-wrap: wrap;
+  }
+  .trust-item { display: flex; align-items: center; gap: 8px; font-size: 0.82rem; color: var(--mid); }
+  .trust-icon { width: 28px; height: 28px; background: var(--sage); border-radius: 50%; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .trust-icon svg { width: 14px; height: 14px; stroke: var(--teal); fill: none; }
+
+  .hero-visual {
+    position: relative; overflow: hidden;
+    background: linear-gradient(160deg, var(--teal-dk) 0%, var(--teal) 60%, #2aaa9e 100%);
+  }
+  .hero-visual-inner {
+    position: absolute; inset: 0;
+    display: flex; flex-direction: column; justify-content: center; align-items: center;
+    padding: 3rem;
+  }
+  .hero-visual-pattern {
+    position: absolute; inset: 0;
+    background-image: radial-gradient(circle at 20% 20%, rgba(255,255,255,0.06) 0%, transparent 50%),
+                      radial-gradient(circle at 80% 80%, rgba(255,255,255,0.04) 0%, transparent 50%);
+  }
+  .hero-stat-card {
+    background: rgba(255,255,255,0.12);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255,255,255,0.2);
+    border-radius: 12px;
+    padding: 2rem 2.5rem;
+    text-align: center; color: white; position: relative; z-index: 1;
+    width: 100%; max-width: 320px;
+    margin-bottom: 1.5rem;
+  }
+  .hero-stat-card .big-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 4rem; font-weight: 600; line-height: 1;
+    color: var(--gold); margin-bottom: 0.3rem;
+  }
+  .hero-stat-card p { font-size: 0.85rem; opacity: 0.85; line-height: 1.5; }
+  .hero-stat-mini {
+    display: flex; gap: 1rem; position: relative; z-index: 1; width: 100%; max-width: 320px;
+  }
+  .mini-card {
+    flex: 1; background: rgba(255,255,255,0.1);
+    border: 1px solid rgba(255,255,255,0.15);
+    border-radius: 8px; padding: 1rem; text-align: center; color: white;
+  }
+  .mini-card .mini-num {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 1.9rem; font-weight: 600; color: var(--gold);
+  }
+  .mini-card p { font-size: 0.72rem; opacity: 0.8; margin-top: 2px; }
+
+  /* ── MARQUEE ── */
+  .marquee-bar {
+    background: var(--teal-dk); color: white;
+    padding: 14px 0; overflow: hidden;
+  }
+  .marquee-track {
+    display: flex; gap: 3rem; white-space: nowrap;
+    animation: marquee 28s linear infinite;
+  }
+  .marquee-track span { font-size: 0.8rem; letter-spacing: 0.06em; text-transform: uppercase; opacity: 0.8; flex-shrink: 0; }
+  .marquee-track span.dot { color: var(--gold); font-size: 1rem; opacity: 1; }
+  @keyframes marquee { 0% { transform: translateX(0); } 100% { transform: translateX(-50%); } }
+
+  /* ── SECTION BASE ── */
+  section { padding: 5rem 5vw; }
+  .container { max-width: 1200px; margin: 0 auto; }
+  .section-label {
+    font-size: 0.72rem; letter-spacing: 0.12em; text-transform: uppercase;
+    color: var(--teal); font-weight: 500; margin-bottom: 1rem;
+  }
+  .section-heading {
+    font-size: clamp(2rem, 3.5vw, 2.8rem);
+    color: var(--teal-dk); margin-bottom: 1rem;
+  }
+  .section-sub { font-size: 1rem; color: var(--mid); max-width: 540px; line-height: 1.75; }
+
+  /* ── WHY SVS ── */
+  .why-svs { background: var(--cream); }
+  .why-grid {
+    display: grid; grid-template-columns: 1fr 1fr;
+    gap: 4rem; align-items: center; margin-top: 3.5rem;
+  }
+  .why-text p { color: var(--mid); font-size: 1rem; line-height: 1.8; margin-bottom: 1.2rem; }
+  .why-text p strong { color: var(--teal-dk); font-weight: 500; }
+  .why-text .why-founder {
+    margin-top: 2rem; padding: 1.5rem;
+    background: white; border-left: 3px solid var(--teal);
+    border-radius: 0 var(--radius) var(--radius) 0;
+  }
+  .why-founder blockquote { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.15rem; color: var(--teal-dk); margin-bottom: 0.6rem; }
+  .why-founder cite { font-size: 0.8rem; color: var(--mid); font-style: normal; }
+  .why-cards { display: flex; flex-direction: column; gap: 1.2rem; }
+  .why-card {
+    background: white; border-radius: 8px; padding: 1.5rem;
+    display: flex; gap: 1rem; align-items: flex-start;
+    border: 1px solid rgba(26,107,107,0.1);
+    transition: transform var(--trans), box-shadow var(--trans);
+  }
+  .why-card:hover { transform: translateX(4px); box-shadow: 0 4px 16px rgba(26,107,107,0.1); }
+  .why-card-icon {
+    width: 42px; height: 42px; background: var(--sage); border-radius: 8px;
+    display: flex; align-items: center; justify-content: center; flex-shrink: 0;
+  }
+  .why-card-icon svg { width: 20px; height: 20px; stroke: var(--teal); fill: none; }
+  .why-card h4 { font-family: 'DM Sans', sans-serif; font-size: 0.95rem; font-weight: 500; margin-bottom: 0.3rem; color: var(--teal-dk); }
+  .why-card p { font-size: 0.85rem; color: var(--mid); }
+
+  /* ── SERVICES ── */
+  .services { background: white; }
+  .services-header { display: flex; justify-content: space-between; align-items: flex-end; margin-bottom: 3rem; flex-wrap: wrap; gap: 1rem; }
+  .services-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; }
+  .service-card {
+    border-radius: 10px; overflow: hidden;
+    border: 1px solid rgba(26,107,107,0.1);
+    transition: transform var(--trans), box-shadow var(--trans);
+    background: white;
+  }
+  .service-card:hover { transform: translateY(-4px); box-shadow: 0 12px 32px rgba(26,107,107,0.12); }
+  .service-card-top {
+    padding: 1.8rem 1.8rem 1.2rem;
+    border-bottom: 1px solid var(--sage);
+  }
+  .service-icon {
+    width: 48px; height: 48px; background: var(--sage); border-radius: 10px;
+    display: flex; align-items: center; justify-content: center; margin-bottom: 1rem;
+  }
+  .service-icon svg { width: 24px; height: 24px; stroke: var(--teal); fill: none; stroke-width: 1.5; }
+  .service-card h3 { font-size: 1.2rem; color: var(--teal-dk); margin-bottom: 0.5rem; }
+  .service-card p { font-size: 0.86rem; color: var(--mid); line-height: 1.65; }
+  .service-card-foot { padding: 1rem 1.8rem; }
+  .service-link { font-size: 0.82rem; color: var(--teal); font-weight: 500; display: flex; align-items: center; gap: 4px; }
+  .service-link::after { content: '→'; transition: transform var(--trans); }
+  .service-card:hover .service-link::after { transform: translateX(4px); }
+  .service-special {
+    grid-column: span 1;
+    background: linear-gradient(135deg, var(--teal-dk), var(--teal));
+    border: none; color: white;
+  }
+  .service-special .service-card-top { border-bottom-color: rgba(255,255,255,0.15); }
+  .service-special .service-icon { background: rgba(255,255,255,0.15); }
+  .service-special .service-icon svg { stroke: white; }
+  .service-special h3 { color: white; }
+  .service-special p { color: rgba(255,255,255,0.8); }
+  .service-special .service-link { color: var(--gold); }
+
+  /* ── LEAD WAIT ── */
+  .no-wait {
+    background: var(--teal-dk); color: white;
+    padding: 4rem 5vw;
+    text-align: center;
+  }
+  .no-wait h2 { font-size: clamp(2rem, 3.5vw, 2.8rem); color: white; margin-bottom: 1rem; }
+  .no-wait p { font-size: 1rem; opacity: 0.8; max-width: 580px; margin: 0 auto 2rem; line-height: 1.75; }
+  .no-wait-stats {
+    display: flex; justify-content: center; gap: 4rem; flex-wrap: wrap; margin-bottom: 2.5rem;
+  }
+  .nw-stat { text-align: center; }
+  .nw-stat .nw-num { font-family: 'Cormorant Garamond', serif; font-size: 2.8rem; font-weight: 600; color: var(--gold); line-height: 1; }
+  .nw-stat p { font-size: 0.8rem; opacity: 0.75; margin-top: 4px; text-transform: uppercase; letter-spacing: 0.06em; }
+
+  /* ── PROCESS ── */
+  .process { background: var(--cream); }
+  .process-steps { display: grid; grid-template-columns: repeat(4, 1fr); gap: 2rem; margin-top: 3rem; position: relative; }
+  .process-steps::before {
+    content: '';
+    position: absolute; top: 28px; left: calc(12.5% + 14px); right: calc(12.5% + 14px);
+    height: 1px; background: var(--sage); z-index: 0;
+  }
+  .step { text-align: center; position: relative; z-index: 1; }
+  .step-num {
+    width: 56px; height: 56px; border-radius: 50%;
+    background: white; border: 2px solid var(--teal);
+    font-family: 'Cormorant Garamond', serif; font-size: 1.4rem; font-weight: 600; color: var(--teal);
+    display: flex; align-items: center; justify-content: center;
+    margin: 0 auto 1rem;
+  }
+  .step h4 { font-size: 1rem; color: var(--teal-dk); margin-bottom: 0.5rem; }
+  .step p { font-size: 0.83rem; color: var(--mid); line-height: 1.6; }
+
+  /* ── SPECIALIST ── */
+  .specialist { background: white; }
+  .specialist-inner {
+    display: grid; grid-template-columns: 1fr 1.6fr;
+    gap: 4rem; align-items: center;
+  }
+  .specialist-img-wrap {
+    position: relative;
+  }
+  .specialist-img-bg {
+    position: absolute; top: -20px; left: -20px; right: 20px; bottom: 20px;
+    background: var(--sage); border-radius: 12px; z-index: 0;
+  }
+  .specialist-img {
+    position: relative; z-index: 1;
+    background: linear-gradient(160deg, var(--teal-dk) 0%, var(--teal-lt) 100%);
+    border-radius: 12px; overflow: hidden; padding-bottom: 125%;
+  }
+  .specialist-img-inner {
+    position: absolute; inset: 0;
+    display: flex; align-items: center; justify-content: center;
+    flex-direction: column; gap: 1rem; padding: 2rem;
+  }
+  .specialist-avatar {
+    width: 100px; height: 100px; border-radius: 50%;
+    background: rgba(255,255,255,0.2); border: 3px solid rgba(255,255,255,0.4);
+    display: flex; align-items: center; justify-content: center;
+  }
+  .specialist-avatar svg { width: 50px; height: 50px; stroke: white; fill: none; }
+  .specialist-name-card { text-align: center; color: white; }
+  .specialist-name-card h3 { font-size: 1.3rem; margin-bottom: 4px; }
+  .specialist-name-card p { font-size: 0.78rem; opacity: 0.8; line-height: 1.5; }
+  .spec-creds {
+    display: flex; flex-wrap: wrap; gap: 8px; justify-content: center; margin-top: 1rem;
+  }
+  .spec-creds span {
+    background: rgba(255,255,255,0.15); border: 1px solid rgba(255,255,255,0.25);
+    color: white; font-size: 0.68rem; letter-spacing: 0.05em; padding: 4px 10px; border-radius: 20px;
+  }
+  .specialist-content { }
+  .specialist-content p { color: var(--mid); font-size: 1rem; line-height: 1.8; margin-bottom: 1.2rem; }
+  .specialist-content p strong { color: var(--teal-dk); font-weight: 500; }
+  .achievements { display: grid; grid-template-columns: 1fr 1fr; gap: 1rem; margin-top: 2rem; }
+  .achievement {
+    padding: 1rem; background: var(--cream); border-radius: 8px;
+    display: flex; gap: 10px; align-items: flex-start;
+  }
+  .ach-icon { width: 32px; height: 32px; background: var(--sage); border-radius: 6px; display: flex; align-items: center; justify-content: center; flex-shrink: 0; }
+  .ach-icon svg { width: 16px; height: 16px; stroke: var(--teal); fill: none; }
+  .achievement p { font-size: 0.8rem; color: var(--mid); line-height: 1.5; }
+  .achievement strong { display: block; font-size: 0.88rem; color: var(--teal-dk); font-weight: 500; margin-bottom: 2px; }
+
+  /* ── INSURANCE ── */
+  .insurance { background: var(--sage); text-align: center; padding: 3rem 5vw; }
+  .insurance h2 { font-size: 1.6rem; color: var(--teal-dk); margin-bottom: 0.6rem; }
+  .insurance p { color: var(--mid); font-size: 0.95rem; max-width: 500px; margin: 0 auto 2rem; }
+  .ins-logos { display: flex; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
+  .ins-pill {
+    background: white; color: var(--teal-dk);
+    padding: 10px 20px; border-radius: 24px; font-size: 0.82rem; font-weight: 500;
+    border: 1px solid rgba(26,107,107,0.15);
+    display: flex; align-items: center; gap: 6px;
+  }
+  .ins-pill::before { content: '✓'; color: var(--teal); font-size: 0.9rem; }
+
+  /* ── TESTIMONIALS ── */
+  .testimonials { background: white; }
+  .testimonials-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1.5rem; margin-top: 3rem; }
+  .testi-card {
+    background: var(--cream); border-radius: 12px; padding: 2rem;
+    position: relative;
+    border: 1px solid rgba(26,107,107,0.08);
+    transition: transform var(--trans), box-shadow var(--trans);
+  }
+  .testi-card:hover { transform: translateY(-3px); box-shadow: 0 8px 24px rgba(26,107,107,0.1); }
+  .testi-stars { color: var(--gold); font-size: 0.9rem; margin-bottom: 1rem; letter-spacing: 2px; }
+  .testi-card blockquote { font-family: 'Cormorant Garamond', serif; font-style: italic; font-size: 1.1rem; color: var(--teal-dk); line-height: 1.6; margin-bottom: 1.2rem; }
+  .testi-card blockquote::before { content: '\201C'; font-size: 3rem; color: var(--sage); line-height: 0; position: relative; top: 16px; margin-right: 4px; }
+  .testi-author { font-size: 0.8rem; color: var(--mid); font-weight: 500; }
+  .testi-source { font-size: 0.72rem; color: var(--teal); }
+
+  /* ── LOCATIONS ── */
+  .locations { background: var(--cream); }
+  .locations-grid { display: grid; grid-template-columns: 1fr 1fr; gap: 2rem; margin-top: 3rem; }
+  .location-card {
+    background: white; border-radius: 10px; padding: 2rem;
+    border: 1px solid rgba(26,107,107,0.1);
+    transition: box-shadow var(--trans);
+  }
+  .location-card:hover { box-shadow: 0 6px 20px rgba(26,107,107,0.1); }
+  .loc-badge {
+    display: inline-block; background: var(--teal); color: white;
+    font-size: 0.7rem; letter-spacing: 0.08em; text-transform: uppercase;
+    padding: 4px 12px; border-radius: 20px; margin-bottom: 1rem; font-weight: 500;
+  }
+  .location-card h3 { font-size: 1.3rem; color: var(--teal-dk); margin-bottom: 1rem; }
+  .loc-detail { display: flex; gap: 10px; align-items: flex-start; margin-bottom: 0.8rem; font-size: 0.88rem; color: var(--mid); }
+  .loc-detail svg { width: 16px; height: 16px; stroke: var(--teal); fill: none; flex-shrink: 0; margin-top: 2px; }
+  .loc-cta {
+    display: inline-flex; align-items: center; gap: 6px;
+    margin-top: 1.2rem; background: var(--sage); color: var(--teal-dk);
+    padding: 10px 20px; border-radius: var(--radius); font-size: 0.85rem; font-weight: 500;
+    transition: background var(--trans);
+  }
+  .loc-cta:hover { background: var(--teal); color: white; }
+
+  /* ── CTA BAND ── */
+  .cta-band {
+    background: linear-gradient(135deg, var(--teal-dk) 0%, var(--teal) 60%, #2aaa9e 100%);
+    color: white; text-align: center; padding: 6rem 5vw;
+    position: relative; overflow: hidden;
+  }
+  .cta-band::before {
+    content: '';
+    position: absolute; inset: 0;
+    background-image: radial-gradient(circle at 15% 50%, rgba(255,255,255,0.05) 0%, transparent 60%),
+                      radial-gradient(circle at 85% 50%, rgba(255,255,255,0.04) 0%, transparent 60%);
+  }
+  .cta-band h2 { font-size: clamp(2rem, 4vw, 3.2rem); color: white; margin-bottom: 1rem; position: relative; }
+  .cta-band p { font-size: 1rem; opacity: 0.85; max-width: 520px; margin: 0 auto 2.5rem; line-height: 1.75; position: relative; }
+  .cta-buttons { display: flex; justify-content: center; gap: 1rem; flex-wrap: wrap; position: relative; }
+  .btn-white {
+    background: white; color: var(--teal-dk);
+    padding: 16px 36px; border-radius: var(--radius);
+    font-size: 0.95rem; font-weight: 500;
+    transition: transform var(--trans), box-shadow var(--trans);
+  }
+  .btn-white:hover { transform: translateY(-2px); box-shadow: 0 8px 24px rgba(0,0,0,0.15); }
+  .btn-outline-white {
+    border: 2px solid rgba(255,255,255,0.5); color: white;
+    padding: 14px 28px; border-radius: var(--radius); font-size: 0.95rem;
+    transition: border-color var(--trans), background var(--trans);
+  }
+  .btn-outline-white:hover { border-color: white; background: rgba(255,255,255,0.1); }
+
+  /* ── FOOTER ── */
+  footer {
+    background: var(--ink); color: rgba(255,255,255,0.7);
+    padding: 4rem 5vw 2rem;
+  }
+  .footer-grid { display: grid; grid-template-columns: 1.5fr 1fr 1fr; gap: 3rem; padding-bottom: 3rem; border-bottom: 1px solid rgba(255,255,255,0.1); }
+  .footer-brand { }
+  .footer-logo {
+    display: flex; align-items: center; gap: 12px; margin-bottom: 1.2rem;
+  }
+  .footer-logo-mark { width: 36px; height: 36px; background: var(--teal); border-radius: 50%; display: flex; align-items: center; justify-content: center; }
+  .footer-logo-mark svg { width: 20px; height: 20px; fill: white; }
+  .footer-logo strong { font-family: 'Cormorant Garamond', serif; font-size: 1.1rem; color: white; }
+  .footer-brand p { font-size: 0.85rem; line-height: 1.7; max-width: 260px; }
+  .footer-contact { margin-top: 1.2rem; }
+  .foot-contact-item { display: flex; gap: 8px; align-items: flex-start; font-size: 0.83rem; margin-bottom: 0.6rem; }
+  .foot-contact-item svg { width: 14px; height: 14px; stroke: var(--teal-lt); fill: none; flex-shrink: 0; margin-top: 2px; }
+  footer h4 { color: white; font-family: 'DM Sans', sans-serif; font-size: 0.88rem; font-weight: 500; letter-spacing: 0.06em; text-transform: uppercase; margin-bottom: 1.2rem; }
+  .foot-links { display: flex; flex-direction: column; gap: 0.6rem; }
+  .foot-links a { font-size: 0.85rem; color: rgba(255,255,255,0.6); transition: color var(--trans); }
+  .foot-links a:hover { color: var(--teal-lt); }
+  .footer-bottom { padding-top: 2rem; display: flex; justify-content: space-between; align-items: center; flex-wrap: gap: 1rem; font-size: 0.78rem; }
+  .footer-bottom p { color: rgba(255,255,255,0.4); }
+
+  /* ── ANIMATIONS ── */
+  .fade-in { opacity: 0; transform: translateY(20px); transition: opacity 0.6s ease, transform 0.6s ease; }
+  .fade-in.visible { opacity: 1; transform: none; }
+  .fade-in:nth-child(2) { transition-delay: 0.1s; }
+  .fade-in:nth-child(3) { transition-delay: 0.2s; }
+  .fade-in:nth-child(4) { transition-delay: 0.3s; }
+
+  /* ── RESPONSIVE ── */
+  @media (max-width: 900px) {
+    .hero { grid-template-columns: 1fr; min-height: auto; }
+    .hero-content { padding: 4rem 5vw 3rem; }
+    .hero-content::after { display: none; }
+    .hero-visual { min-height: 320px; }
+    .hero-stat-card, .hero-stat-mini { max-width: 420px; }
+    .why-grid { grid-template-columns: 1fr; gap: 2.5rem; }
+    .services-grid { grid-template-columns: 1fr 1fr; }
+    .process-steps { grid-template-columns: 1fr 1fr; }
+    .process-steps::before { display: none; }
+    .specialist-inner { grid-template-columns: 1fr; }
+    .specialist-img-wrap { max-width: 360px; }
+    .specialist-img { padding-bottom: 80%; }
+    .testimonials-grid { grid-template-columns: 1fr 1fr; }
+    .locations-grid { grid-template-columns: 1fr; }
+    .footer-grid { grid-template-columns: 1fr 1fr; gap: 2rem; }
+    .nav-links { display: none; }
+    .hamburger { display: block; }
+  }
+  @media (max-width: 600px) {
+    section { padding: 3.5rem 5vw; }
+    .hero-trust { gap: 1rem; }
+    .services-grid { grid-template-columns: 1fr; }
+    .testimonials-grid { grid-template-columns: 1fr; }
+    .achievements { grid-template-columns: 1fr; }
+    .no-wait-stats { gap: 2rem; }
+    .footer-grid { grid-template-columns: 1fr; }
+    .process-steps { grid-template-columns: 1fr; }
+  }
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav id="mainNav">
+  <a href="#" class="nav-logo" aria-label="SVS Rehab Home">
+    <div class="nav-logo-mark">
+      <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+    </div>
+    <div class="nav-logo-text">
+      <strong>SVS Rehab</strong>
+      <span>Swallowing · Voice · Speech</span>
+    </div>
+  </a>
+  <div class="nav-links">
+    <a href="#services">Services</a>
+    <a href="#about">About</a>
+    <a href="#process">Our Process</a>
+    <a href="#locations">Locations</a>
+    <a href="tel:9053020998" class="nav-cta">Call 905-302-0998</a>
+  </div>
+  <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Navigation">
+  <a href="#services" onclick="closeMob()">Services</a>
+  <a href="#about" onclick="closeMob()">About Dr. Mohamed</a>
+  <a href="#process" onclick="closeMob()">Our Process</a>
+  <a href="#locations" onclick="closeMob()">Locations</a>
+  <a href="tel:9053020998">📞 905-302-0998</a>
+  <a href="mailto:info@rehabsvs.com">✉ info@rehabsvs.com</a>
+  <a href="https://www.rehabsvs.com/booking" class="mob-cta">Book an Appointment</a>
+</div>
+
+<!-- HERO -->
+<section class="hero" aria-label="Hero">
+  <div class="hero-content">
+    <div class="hero-badge">Mississauga &amp; Toronto · Est. 2010</div>
+    <h1>Specialized Care for <em>Voice, Speech &amp; Swallowing</em> Disorders</h1>
+    <p class="hero-desc">SVS Rehab provides expert speech-language pathology, myofunctional therapy, and VitalStim treatment — with no long waitlists. Private clinic access when government services aren't enough.</p>
+    <div class="hero-actions">
+      <a href="https://www.rehabsvs.com/booking" class="btn-primary">Book an Assessment →</a>
+      <a href="tel:9053020998" class="btn-ghost">Call 905-302-0998</a>
+    </div>
+    <div class="hero-trust">
+      <div class="trust-item">
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <span>Health insurance accepted</span>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24" stroke-width="2"><path d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <span>No 6-month waitlists</span>
+      </div>
+      <div class="trust-item">
+        <div class="trust-icon">
+          <svg viewBox="0 0 24 24" stroke-width="2"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+        </div>
+        <span>2 GTA clinic locations</span>
+      </div>
+    </div>
+  </div>
+  <div class="hero-visual" aria-hidden="true">
+    <div class="hero-visual-pattern"></div>
+    <div class="hero-visual-inner">
+      <div class="hero-stat-card">
+        <div class="big-num">15+</div>
+        <p>Years of specialized swallowing, voice &amp; speech rehabilitation serving the Greater Toronto Area</p>
+      </div>
+      <div class="hero-stat-mini">
+        <div class="mini-card">
+          <div class="mini-num">PhD</div>
+          <p>Founder's highest credential</p>
+        </div>
+        <div class="mini-card">
+          <div class="mini-num">2</div>
+          <p>GTA clinic locations</p>
+        </div>
+        <div class="mini-card">
+          <div class="mini-num">COM®</div>
+          <p>Certified Orofacial Myologist</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- MARQUEE -->
+<div class="marquee-bar" aria-hidden="true">
+  <div class="marquee-track">
+    <span>Swallowing &amp; Dysphagia</span><span class="dot">·</span>
+    <span>Voice Disorders</span><span class="dot">·</span>
+    <span>Speech Therapy</span><span class="dot">·</span>
+    <span>Orofacial Myofunctional Therapy</span><span class="dot">·</span>
+    <span>VitalStim Therapy</span><span class="dot">·</span>
+    <span>Aphasia Rehab</span><span class="dot">·</span>
+    <span>Articulation Disorders</span><span class="dot">·</span>
+    <span>Language Delay</span><span class="dot">·</span>
+    <span>Stuttering</span><span class="dot">·</span>
+    <span>Feeding &amp; Swallowing</span><span class="dot">·</span>
+    <!-- repeat for seamless loop -->
+    <span>Swallowing &amp; Dysphagia</span><span class="dot">·</span>
+    <span>Voice Disorders</span><span class="dot">·</span>
+    <span>Speech Therapy</span><span class="dot">·</span>
+    <span>Orofacial Myofunctional Therapy</span><span class="dot">·</span>
+    <span>VitalStim Therapy</span><span class="dot">·</span>
+    <span>Aphasia Rehab</span><span class="dot">·</span>
+    <span>Articulation Disorders</span><span class="dot">·</span>
+    <span>Language Delay</span><span class="dot">·</span>
+    <span>Stuttering</span><span class="dot">·</span>
+    <span>Feeding &amp; Swallowing</span><span class="dot">·</span>
+  </div>
+</div>
+
+<!-- WHY SVS -->
+<section class="why-svs" id="why">
+  <div class="container">
+    <div class="why-grid">
+      <div class="why-text fade-in">
+        <p class="section-label">Why SVS Rehab</p>
+        <h2 class="section-heading">When the System Isn't Enough, We Step In</h2>
+        <p>SVS Rehab was founded because too many patients — stroke survivors, children with feeding difficulties, adults with voice disorders — are discharged from government health centres before they have fully recovered.</p>
+        <p>Hospital waitlists in Ontario can exceed <strong>six months</strong>. Government-funded sessions run out while patients still need care. <strong>We exist to close that gap.</strong></p>
+        <p>At our private clinic, you receive the uninterrupted, intensive rehabilitation that research shows leads to the best outcomes — especially in the critical early months following a stroke or acquired brain injury.</p>
+        <div class="why-founder">
+          <blockquote>"Patients frequently require additional treatment after being released from government centres. Far too often they are discharged and still require further therapy for a full recovery."</blockquote>
+          <cite>— Dr. Mohamed A. Mohamed, PhD, CCC-SLP, Founder of SVS Rehab</cite>
+        </div>
+      </div>
+      <div class="why-cards">
+        <div class="why-card fade-in">
+          <div class="why-card-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>No Long Waitlists</h4>
+            <p>Start your therapy quickly — not after a 6-month government waitlist that delays recovery when time matters most.</p>
+          </div>
+        </div>
+        <div class="why-card fade-in">
+          <div class="why-card-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>Highly Credentialed Team</h4>
+            <p>Led by Dr. Mohamed A. Mohamed — PhD, CCC-SLP, C-SLP, Reg. CASLPO, and Certified Orofacial Myologist (COM®) — with decades of clinical experience.</p>
+          </div>
+        </div>
+        <div class="why-card fade-in">
+          <div class="why-card-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M4.318 6.318a4.5 4.5 0 000 6.364L12 20.364l7.682-7.682a4.5 4.5 0 00-6.364-6.364L12 7.636l-1.318-1.318a4.5 4.5 0 00-6.364 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>Patient-Centred Care</h4>
+            <p>We tailor every treatment plan to the individual — from tube-fed patients learning to eat orally again, to children overcoming articulation delays.</p>
+          </div>
+        </div>
+        <div class="why-card fade-in">
+          <div class="why-card-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <div>
+            <h4>Research-Backed &amp; Published</h4>
+            <p>Dr. Mohamed is the author of <em>Feeding the Dysphagic Patient</em> (2005) and co-author of the <em>Treatment of OMD: Muscle &amp; Exercise Manual</em> (2021).</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+  <div class="container">
+    <div class="services-header">
+      <div>
+        <p class="section-label">What We Treat</p>
+        <h2 class="section-heading">Expert Therapy for Complex Conditions</h2>
+      </div>
+      <a href="https://www.rehabsvs.com/services" class="btn-ghost">View All Services</a>
+    </div>
+    <div class="services-grid">
+      <div class="service-card fade-in">
+        <div class="service-card-top">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M9.663 17h4.673M12 3v1m6.364 1.636l-.707.707M21 12h-1M4 12H3m3.343-5.657l-.707-.707m2.828 9.9a5 5 0 117.072 0l-.548.547A3.374 3.374 0 0014 18.469V19a2 2 0 11-4 0v-.531c0-.895-.356-1.754-.988-2.386l-.548-.547z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Swallowing &amp; Dysphagia</h3>
+          <p>Comprehensive assessment and treatment for adults and children experiencing difficulty swallowing, including post-stroke dysphagia and tube-feeding weaning.</p>
+        </div>
+        <div class="service-card-foot"><span class="service-link">Learn more</span></div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-card-top">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M19 11a7 7 0 01-7 7m0 0a7 7 0 01-7-7m7 7v4m0 0H8m4 0h4m-4-8a3 3 0 01-3-3V5a3 3 0 116 0v6a3 3 0 01-3 3z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Voice Disorders</h3>
+          <p>Assessment and therapy for abnormal pitch, loudness, or vocal quality caused by laryngeal dysfunction, neurological conditions, or vocal misuse.</p>
+        </div>
+        <div class="service-card-foot"><span class="service-link">Learn more</span></div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-card-top">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M8 12h.01M12 12h.01M16 12h.01M21 12c0 4.418-4.03 8-9 8a9.863 9.863 0 01-4.255-.949L3 20l1.395-3.72C3.512 15.042 3 13.574 3 12c0-4.418 4.03-8 9-8s9 3.582 9 8z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Aphasia Rehabilitation</h3>
+          <p>Restoring language and communication abilities for individuals following stroke or acquired brain injury through evidence-based language therapy.</p>
+        </div>
+        <div class="service-card-foot"><span class="service-link">Learn more</span></div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-card-top">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M14.828 14.828a4 4 0 01-5.656 0M9 10h.01M15 10h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>Feeding &amp; Pediatric</h3>
+          <p>Supporting children with feeding difficulties, language delay, and articulation disorders with compassionate, play-based therapeutic approaches.</p>
+        </div>
+        <div class="service-card-foot"><span class="service-link">Learn more</span></div>
+      </div>
+
+      <div class="service-card service-special fade-in">
+        <div class="service-card-top">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5"><path d="M13 10V3L4 14h7v7l9-11h-7z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </div>
+          <h3>VitalStim® Therapy</h3>
+          <p>A breakthrough neuromuscular electrical stimulation therapy for dysphagia — one of the most advanced interventions available for swallowing disorders.</p>
+        </div>
+        <div class="service-card-foot"><span class="service-link">Learn more</span></div>
+      </div>
+
+      <div class="service-card fade-in">
+        <div class="service-card-top">
+          <div class="service-icon">
+            <svg viewBox="0 0 24 24" stroke-width="1.5"><circle cx="12" cy="12" r="9" stroke-linecap="round"/><path d="M9 9s.5-2 3-2 3 2 3 2-1 2-3 3" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="17" r=".5" fill="currentColor" stroke="none"/></svg>
+          </div>
+          <h3>Orofacial Myofunctional Therapy</h3>
+          <p>Evidence-based treatment for tongue thrust, incorrect swallowing patterns, mouth breathing, and related orofacial muscle disorders in children and adults.</p>
+        </div>
+        <div class="service-card-foot"><span class="service-link">Learn more</span></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- NO WAIT BAND -->
+<div class="no-wait" id="access">
+  <div class="container">
+    <h2>Don't Wait 6 Months.<br>Start Your Recovery Now.</h2>
+    <p>Ontario's public system can't always provide the frequency of care needed for optimal recovery. At SVS Rehab, you access the sessions your condition actually requires — when it matters most.</p>
+    <div class="no-wait-stats">
+      <div class="nw-stat"><div class="nw-num">6+</div><p>Months avg. hospital waitlist</p></div>
+      <div class="nw-stat"><div class="nw-num">Fast</div><p>Private clinic access</p></div>
+      <div class="nw-stat"><div class="nw-num">2010</div><p>Serving GTA since</p></div>
+    </div>
+    <a href="https://www.rehabsvs.com/booking" class="btn-white">Book Your Assessment →</a>
+  </div>
+</div>
+
+<!-- PROCESS -->
+<section class="process" id="process">
+  <div class="container">
+    <p class="section-label">How It Works</p>
+    <h2 class="section-heading">A Clear Path to Recovery</h2>
+    <p class="section-sub">From your first call to ongoing therapy, we make the process straightforward and compassionate.</p>
+    <div class="process-steps">
+      <div class="step fade-in">
+        <div class="step-num">1</div>
+        <h4>Contact &amp; Consult</h4>
+        <p>Call 905-302-0998 or book online. We'll discuss your concerns and confirm how we can help.</p>
+      </div>
+      <div class="step fade-in">
+        <div class="step-num">2</div>
+        <h4>Comprehensive Assessment</h4>
+        <p>A thorough clinical evaluation to understand the nature and severity of your condition and establish a baseline.</p>
+      </div>
+      <div class="step fade-in">
+        <div class="step-num">3</div>
+        <h4>Personalised Plan</h4>
+        <p>We design an individualized therapy programme based on your diagnosis, goals, and schedule.</p>
+      </div>
+      <div class="step fade-in">
+        <div class="step-num">4</div>
+        <h4>Ongoing Therapy &amp; Progress</h4>
+        <p>Regular sessions with measurable milestones, adapted as you progress toward your recovery goals.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SPECIALIST / ABOUT -->
+<section class="specialist" id="about">
+  <div class="container">
+    <div class="specialist-inner">
+      <div class="specialist-img-wrap fade-in">
+        <div class="specialist-img-bg"></div>
+        <div class="specialist-img">
+          <div class="specialist-img-inner">
+            <div class="specialist-avatar">
+              <svg viewBox="0 0 24 24" stroke-width="1.2"><path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2" stroke-linecap="round" stroke-linejoin="round"/><circle cx="12" cy="7" r="4" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            </div>
+            <div class="specialist-name-card">
+              <h3>Dr. Mohamed A. Mohamed</h3>
+              <p>Founder &amp; Clinical Director<br>SVS Rehab Clinic</p>
+              <div class="spec-creds">
+                <span>PhD</span>
+                <span>CCC-SLP</span>
+                <span>C-SLP</span>
+                <span>Reg. CASLPO</span>
+                <span>COM®</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <div class="specialist-content fade-in">
+        <p class="section-label">Our Founder</p>
+        <h2 class="section-heading">Decades of Clinical Expertise</h2>
+        <p>Dr. Mohamed A. Mohamed holds a Master's in Speech–Language Pathology, a Master's in Psychology, and a <strong>PhD in Clinical Psychology</strong>. He is a Speech-Language Pathologist and <strong>Certified Orofacial Myologist (COM®)</strong> — one of the most specialized designations in the field.</p>
+        <p>He founded SVS Rehab in Mississauga in <strong>2010</strong>, driven by a commitment to give patients the intensive, continued care that government health centres couldn't provide. Prior to founding SVS, he served as <strong>Professional Practice Leader at Humber River Hospital</strong> and was appointed to the ASHA Convention Swallowing Committee in Philadelphia.</p>
+        <p>He is the published author of <em>Feeding the Dysphagic Patient</em> (2005) and co-author of the <em>Treatment of Orofacial Myofunctional Disorders: Muscle &amp; Exercise Manual</em> (2021) — resources used by clinicians internationally.</p>
+        <div class="achievements">
+          <div class="achievement">
+            <div class="ach-icon"><svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M12 6.253v13m0-13C10.832 5.477 9.246 5 7.5 5S4.168 5.477 3 6.253v13C4.168 18.477 5.754 18 7.5 18s3.332.477 4.5 1.253m0-13C13.168 5.477 14.754 5 16.5 5c1.747 0 3.332.477 4.5 1.253v13C19.832 18.477 18.247 18 16.5 18c-1.746 0-3.332.477-4.5 1.253" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div><strong>Published Author</strong><p><em>Feeding the Dysphagic Patient</em> (2005)</p></div>
+          </div>
+          <div class="achievement">
+            <div class="ach-icon"><svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M19 21V5a2 2 0 00-2-2H7a2 2 0 00-2 2v16m14 0h2m-2 0h-5m-9 0H3m2 0h5M9 7h1m-1 4h1m4-4h1m-1 4h1m-5 10v-5a1 1 0 011-1h2a1 1 0 011 1v5m-4 0h4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div><strong>Hospital Leadership</strong><p>Practice Leader, Humber River Hospital</p></div>
+          </div>
+          <div class="achievement">
+            <div class="ach-icon"><svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div><strong>ASHA Committee Member</strong><p>Swallowing Disorders, Philadelphia 2010</p></div>
+          </div>
+          <div class="achievement">
+            <div class="ach-icon"><svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M21 13.255A23.931 23.931 0 0112 15c-3.183 0-6.22-.62-9-1.745M16 6V4a2 2 0 00-2-2h-4a2 2 0 00-2 2v2m4 6h.01M5 20h14a2 2 0 002-2V8a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+            <div><strong>IAOM Course Instructor</strong><p>Tongue Thrust &amp; Myofunctional Training</p></div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- INSURANCE -->
+<div class="insurance">
+  <div class="container">
+    <h2>Covered by Your Health Plan</h2>
+    <p>SVS Rehab accepts a range of insurance and extended health benefit plans. Contact us to verify your coverage before your first appointment.</p>
+    <div class="ins-logos">
+      <span class="ins-pill">Extended Health Benefits</span>
+      <span class="ins-pill">Private Insurance</span>
+      <span class="ins-pill">Motor Vehicle Accident</span>
+      <span class="ins-pill">Workplace Safety (WSIB)</span>
+      <span class="ins-pill">Out-of-Pocket Available</span>
+    </div>
+  </div>
+</div>
+
+<!-- TESTIMONIALS -->
+<section class="testimonials" id="testimonials">
+  <div class="container">
+    <p class="section-label">Patient Stories</p>
+    <h2 class="section-heading">Real Outcomes, Real Lives</h2>
+    <div class="testimonials-grid">
+      <div class="testi-card fade-in">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>After my stroke, the hospital sent me home with only a few sessions. SVS gave me the therapy I actually needed to get my swallowing back.</blockquote>
+        <p class="testi-author">Stroke Survivor, Mississauga</p>
+        <p class="testi-source">Swallowing Rehabilitation Patient</p>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>My son's speech and feeding improved dramatically after myofunctional therapy at SVS. We saw results within a few months.</blockquote>
+        <p class="testi-author">Parent of Pediatric Patient, Toronto</p>
+        <p class="testi-source">Orofacial Myofunctional Therapy</p>
+      </div>
+      <div class="testi-card fade-in">
+        <div class="testi-stars">★★★★★</div>
+        <blockquote>Dr. Mohamed is incredibly knowledgeable. He identified what other clinicians had missed and designed a plan that finally worked.</blockquote>
+        <p class="testi-author">Voice Disorder Patient, GTA</p>
+        <p class="testi-source">Voice &amp; Speech Rehabilitation</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- LOCATIONS -->
+<section class="locations" id="locations">
+  <div class="container">
+    <p class="section-label">Find Us</p>
+    <h2 class="section-heading">Two GTA Locations</h2>
+    <p class="section-sub">Conveniently located in Mississauga and Toronto to serve patients across the Greater Toronto Area.</p>
+    <div class="locations-grid">
+      <div class="location-card fade-in">
+        <span class="loc-badge">Primary Location</span>
+        <h3>Mississauga Clinic</h3>
+        <div class="loc-detail">
+          <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>2000 Credit Valley Rd., Suite #410<br>Mississauga, ON L5M 4N4</span>
+        </div>
+        <div class="loc-detail">
+          <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>905-302-0998</span>
+        </div>
+        <div class="loc-detail">
+          <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>info@rehabsvs.com</span>
+        </div>
+        <a href="https://maps.app.goo.gl/VA4Cuz1zX9a9NnQRA" target="_blank" rel="noopener" class="loc-cta">
+          <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" width="14" height="14"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Get Directions
+        </a>
+      </div>
+      <div class="location-card fade-in">
+        <span class="loc-badge" style="background: var(--teal-lt);">Toronto Location</span>
+        <h3>Toronto Clinic</h3>
+        <div class="loc-detail">
+          <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M17.657 16.657L13.414 20.9a1.998 1.998 0 01-2.827 0l-4.244-4.243a8 8 0 1111.314 0z" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 11a3 3 0 11-6 0 3 3 0 016 0z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>745 Danforth Ave., Suite #203<br>Toronto, ON M4J 1L4</span>
+        </div>
+        <div class="loc-detail">
+          <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>905-302-0998</span>
+        </div>
+        <div class="loc-detail">
+          <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          <span>info@rehabsvs.com</span>
+        </div>
+        <a href="https://www.google.com/maps/search/745+Danforth+Ave+Toronto+ON" target="_blank" rel="noopener" class="loc-cta">
+          <svg viewBox="0 0 24 24" stroke="currentColor" fill="none" stroke-width="1.8" width="14" height="14"><path d="M10 6H6a2 2 0 00-2 2v10a2 2 0 002 2h10a2 2 0 002-2v-4M14 4h6m0 0v6m0-6L10 14" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          Get Directions
+        </a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CTA BAND -->
+<div class="cta-band">
+  <div class="container">
+    <h2>Ready to Start Your<br>Recovery Journey?</h2>
+    <p>Don't delay the care you need. SVS Rehab provides the specialized, evidence-based therapy that gets results — starting sooner than a hospital waitlist ever could.</p>
+    <div class="cta-buttons">
+      <a href="https://www.rehabsvs.com/booking" class="btn-white">Book an Appointment →</a>
+      <a href="tel:9053020998" class="btn-outline-white">Call 905-302-0998</a>
+    </div>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <div class="container">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="footer-logo">
+          <div class="footer-logo-mark">
+            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-1 14H9V8h2v8zm4 0h-2V8h2v8z"/></svg>
+          </div>
+          <strong>SVS Rehab Clinic</strong>
+        </div>
+        <p>Specialized swallowing, voice and speech rehabilitation for the Greater Toronto Area since 2010. Private clinic care when the system isn't enough.</p>
+        <div class="footer-contact">
+          <div class="foot-contact-item">
+            <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M3 5a2 2 0 012-2h3.28a1 1 0 01.948.684l1.498 4.493a1 1 0 01-.502 1.21l-2.257 1.13a11.042 11.042 0 005.516 5.516l1.13-2.257a1 1 0 011.21-.502l4.493 1.498a1 1 0 01.684.949V19a2 2 0 01-2 2h-1C9.716 21 3 14.284 3 6V5z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>905-302-0998</span>
+          </div>
+          <div class="foot-contact-item">
+            <svg viewBox="0 0 24 24" stroke-width="1.8"><path d="M3 8l7.89 5.26a2 2 0 002.22 0L21 8M5 19h14a2 2 0 002-2V7a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" stroke-linecap="round" stroke-linejoin="round"/></svg>
+            <span>info@rehabsvs.com</span>
+          </div>
+        </div>
+      </div>
+      <div>
+        <h4>Services</h4>
+        <div class="foot-links">
+          <a href="https://www.rehabsvs.com/copy-of-stuttering">Swallowing &amp; Dysphagia</a>
+          <a href="https://www.rehabsvs.com/copy-of-vital-stim-therapy">Voice Disorders</a>
+          <a href="https://www.rehabsvs.com/cardiology">Aphasia Rehabilitation</a>
+          <a href="https://www.rehabsvs.com/neurology">Articulation Disorders</a>
+          <a href="https://www.rehabsvs.com/orthopaedics">Feeding &amp; Swallowing</a>
+          <a href="https://www.rehabsvs.com/copy-of-orofacial-myofunctional-1">Myofunctional Therapy</a>
+          <a href="https://www.rehabsvs.com/copy-of-vital-stim-therapy-1">VitalStim® Therapy</a>
+        </div>
+      </div>
+      <div>
+        <h4>Clinic</h4>
+        <div class="foot-links">
+          <a href="https://www.rehabsvs.com/about-us">About Us</a>
+          <a href="https://www.rehabsvs.com/booking">Book an Appointment</a>
+          <a href="https://www.rehabsvs.com/contact">Contact</a>
+          <a href="https://www.rehabsvs.com/blank">IAOM Courses</a>
+          <a href="https://www.rehabsvs.com/shop">Shop</a>
+        </div>
+        <h4 style="margin-top: 2rem;">Locations</h4>
+        <div class="foot-links">
+          <a href="https://maps.app.goo.gl/VA4Cuz1zX9a9NnQRA">Mississauga — 2000 Credit Valley Rd #410</a>
+          <a href="https://www.google.com/maps/search/745+Danforth+Ave+Toronto">Toronto — 745 Danforth Ave #203</a>
+        </div>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 SVS Rehab Clinic — Swallowing, Voice & Speech Rehabilitation Services, Mississauga &amp; Toronto, Ontario.</p>
+      <p>Reg. CASLPO · CCC-SLP Accredited</p>
+    </div>
+  </div>
+</footer>
+
+<script>
+  // Nav scroll
+  const nav = document.getElementById('mainNav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 40);
+  }, { passive: true });
+
+  // Mobile menu
+  const ham = document.getElementById('hamburger');
+  const mob = document.getElementById('mobileMenu');
+  ham.addEventListener('click', () => {
+    const isOpen = mob.classList.toggle('open');
+    ham.setAttribute('aria-expanded', isOpen);
+    document.body.style.overflow = isOpen ? 'hidden' : '';
+  });
+  function closeMob() {
+    mob.classList.remove('open');
+    ham.setAttribute('aria-expanded', 'false');
+    document.body.style.overflow = '';
+  }
+
+  // Intersection Observer for fade-in
+  const fadeEls = document.querySelectorAll('.fade-in');
+  const io = new IntersectionObserver((entries) => {
+    entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); io.unobserve(e.target); } });
+  }, { threshold: 0.12 });
+  fadeEls.forEach(el => io.observe(el));
+</script>
+</body>
+</html>
